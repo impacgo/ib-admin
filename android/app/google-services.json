@@ -1,0 +1,142 @@
+{
+  "project_info": {
+    "project_number": "964413021829",
+    "project_id": "ironingboy-dd5d6",
+    "storage_bucket": "ironingboy-dd5d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964413021829:android:1043ff6e48c3954df993ec",
+        "android_client_info": {
+          "package_name": "com.impacgo.IBadmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "964413021829-gimnqvnp7njn07dsjiupr80cbi41jngh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcYDAn2odJWAmEgLwfwEGQaDFPdAHLynA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "964413021829-gimnqvnp7njn07dsjiupr80cbi41jngh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "964413021829-67bophbu6napb2ku9eni8u6349097taa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.impacgo.ironingboy"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964413021829:android:23e5f42b09c5cd0df993ec",
+        "android_client_info": {
+          "package_name": "com.impacgo.ibadmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "964413021829-gimnqvnp7njn07dsjiupr80cbi41jngh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcYDAn2odJWAmEgLwfwEGQaDFPdAHLynA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "964413021829-gimnqvnp7njn07dsjiupr80cbi41jngh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "964413021829-67bophbu6napb2ku9eni8u6349097taa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.impacgo.ironingboy"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964413021829:android:6f4564a3131939d0f993ec",
+        "android_client_info": {
+          "package_name": "com.impacgo.ironingboy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "964413021829-0cbvgjv0dimoem92jk34c5ha4tfqkreo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.impacgo.ironingboy",
+            "certificate_hash": "bb8d1cc1af94dd1a703f02b7182e4f182a3d4aff"
+          }
+        },
+        {
+          "client_id": "964413021829-3qp6713fo29m6j4l07664hn86v24c72l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.impacgo.ironingboy",
+            "certificate_hash": "3d828562a22070cf6f7922465219832351629a3f"
+          }
+        },
+        {
+          "client_id": "964413021829-3vndha88dnjpg8jsatdha7ettt2c5620.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.impacgo.ironingboy",
+            "certificate_hash": "b9c8052a9c79a12e0f4a774c18cf2c8c9e4e1b42"
+          }
+        },
+        {
+          "client_id": "964413021829-gimnqvnp7njn07dsjiupr80cbi41jngh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcYDAn2odJWAmEgLwfwEGQaDFPdAHLynA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "964413021829-gimnqvnp7njn07dsjiupr80cbi41jngh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "964413021829-67bophbu6napb2ku9eni8u6349097taa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.impacgo.ironingboy"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
